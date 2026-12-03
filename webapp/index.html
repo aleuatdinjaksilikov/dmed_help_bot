@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>DMED test</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  :root {
+    --bg: var(--tg-theme-secondary-bg-color, #f2f4f7);
+    --card: var(--tg-theme-bg-color, #ffffff);
+    --text: var(--tg-theme-text-color, #1d2433);
+    --hint: var(--tg-theme-hint-color, #5b6475);
+    --accent: var(--tg-theme-button-color, #2563eb);
+    --accent-text: var(--tg-theme-button-text-color, #ffffff);
+    --line: rgba(127, 127, 127, .25);
+    --ok: #16a34a; --ok-bg: rgba(22, 163, 74, .14);
+    --bad: #dc2626; --bad-bg: rgba(220, 38, 38, .14);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 12px; }
+  .card { background: var(--card); border-radius: 14px; padding: 16px; }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  .top { display: flex; justify-content: space-between; font-size: 14px; color: var(--hint); margin-bottom: 8px; }
+  .bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin-bottom: 14px; }
+  .bar div { height: 100%; background: var(--accent); width: 0; transition: width .2s; }
+  .q { font-size: 18px; font-weight: 600; line-height: 1.4; margin: 0 0 14px; }
+  .opt { display: block; width: 100%; text-align: left; font-size: 16px; line-height: 1.4; padding: 14px; margin-bottom: 10px;
+         border: 2px solid var(--line); border-radius: 10px; background: transparent; color: inherit; cursor: pointer; font-family: inherit; }
+  .opt b { color: var(--hint); margin-right: 6px; }
+  .opt.ok { border-color: var(--ok); background: var(--ok-bg); }
+  .opt.bad { border-color: var(--bad); background: var(--bad-bg); }
+  .opt:disabled { cursor: default; }
+  .btn { display: block; width: 100%; padding: 14px; font-size: 17px; font-weight: 600; border: 0; border-radius: 10px;
+         background: var(--accent); color: var(--accent-text); cursor: pointer; margin-top: 8px; font-family: inherit; }
+  .btn.sec { background: var(--line); color: var(--text); }
+  .hide { display: none !important; }
+  .score { font-size: 44px; font-weight: 700; text-align: center; margin: 10px 0 4px; }
+  .center { text-align: center; color: var(--hint); }
+  .rev { border-top: 1px solid var(--line); padding: 12px 0; font-size: 15px; line-height: 1.4; }
+  .rev .y { color: var(--bad); margin-top: 4px; } .rev .c { color: var(--ok); margin-top: 2px; }
+  .note { font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div id="loading" class="card center">Yuklanmoqda…</div>
+
+  <div id="quiz" class="card hide">
+    <div class="top"><span id="num"></span><span id="pts"></span></div>
+    <div class="bar"><div id="prog"></div></div>
+    <div class="q" id="qtext"></div>
+    <div id="opts"></div>
+    <button class="btn hide" id="next">Keyingi savol</button>
+    <button class="btn sec" id="stop">Testni yakunlash</button>
+  </div>
+
+  <div id="result" class="card hide">
+    <h1 class="center">Natija</h1>
+    <div class="score" id="score"></div>
+    <p class="center" id="pct"></p>
+    <button class="btn" id="send">Natijani botga yuborish</button>
+    <p class="center note" id="sendNote">Xato javoblar ro'yxati botga chatga yuboriladi.</p>
+    <button class="btn sec" id="restart">Qaytadan boshlash</button>
+    <h1 style="margin-top:20px" id="revTitle"></h1>
+    <div id="review"></div>
+  </div>
+
+</div>
+
+<script>
+(function () {
+  var tg = window.Telegram && window.Telegram.WebApp;
+  if (tg) { tg.ready(); tg.expand(); }
+
+  var DATA = [], order = [], cur = 0, correct = 0, answered = 0, wrong = [], sent = false;
+  var L = ["A", "B", "C", "D"];
+  var $ = function (id) { return document.getElementById(id); };
+
+  // Number of questions comes from the bot: index.html?n=20
+  var params = new URLSearchParams(location.search);
+  var requested = parseInt(params.get("n"), 10);
+
+  function shuffle(a) {
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function show(id) {
+    ["loading", "quiz", "result"].forEach(function (x) { $(x).classList.toggle("hide", x !== id); });
+    window.scrollTo(0, 0);
+  }
+  function haptic(type) {
+    try { tg && tg.HapticFeedback && tg.HapticFeedback.notificationOccurred(type); } catch (e) {}
+  }
+
+  function start() {
+    var n = requested > 0 ? Math.min(requested, DATA.length) : DATA.length;
+    order = shuffle(DATA.map(function (_, i) { return i; })).slice(0, n);
+    cur = 0; correct = 0; answered = 0; wrong = []; sent = false;
+    if (tg) tg.enableClosingConfirmation();
+    show("quiz");
+    render();
+  }
+
+  function render() {
+    var d = DATA[order[cur]];
+    $("num").textContent = "Savol " + (cur + 1) + " / " + order.length;
+    $("pts").textContent = "To'g'ri: " + correct;
+    $("prog").style.width = (cur / order.length * 100) + "%";
+    $("qtext").textContent = d.q;
+    var box = $("opts");
+    box.innerHTML = "";
+    shuffle([0, 1, 2, 3]).forEach(function (k, i) {
+      var b = document.createElement("button");
+      b.className = "opt";
+      b.innerHTML = "<b>" + L[i] + ")</b>";
+      b.appendChild(document.createTextNode(d.a[k]));
+      b.dataset.k = k;
+      b.onclick = function () { pick(b); };
+      box.appendChild(b);
+    });
+    $("next").classList.add("hide");
+  }
+
+  function pick(b) {
+    document.querySelectorAll("#opts .opt").forEach(function (x) {
+      x.disabled = true;
+      if (x.dataset.k === "0") x.classList.add("ok");
+    });
+    answered++;
+    var k = parseInt(b.dataset.k, 10);
+    if (k === 0) { correct++; haptic("success"); }
+    else { b.classList.add("bad"); wrong.push([order[cur], k]); haptic("error"); }
+    $("pts").textContent = "To'g'ri: " + correct;
+    $("next").textContent = cur + 1 < order.length ? "Keyingi savol" : "Natijani ko'rish";
+    $("next").classList.remove("hide");
+  }
+
+  function nextQ() {
+    cur++;
+    if (cur < order.length) { render(); window.scrollTo(0, 0); }
+    else finish();
+  }
+
+  function finish() {
+    if (tg) tg.disableClosingConfirmation();
+    $("score").textContent = correct + " / " + order.length;
+    var p = Math.round(correct / order.length * 100);
+    $("pct").textContent = p + "% to'g'ri  •  javob berilgan: " + answered + " ta";
+    $("revTitle").textContent = wrong.length ? "Xato javoblar (" + wrong.length + ")" : "Xato javob yo'q!";
+    var r = $("review");
+    r.innerHTML = "";
+    wrong.forEach(function (w, i) {
+      var d = DATA[w[0]];
+      var div = document.createElement("div");
+      div.className = "rev";
+      div.innerHTML = "<b></b><div class='y'></div><div class='c'></div>";
+      div.children[0].textContent = (i + 1) + ". " + d.q;
+      div.children[1].textContent = "✗ Sizning javobingiz: " + d.a[w[1]];
+      div.children[2].textContent = "✓ To'g'ri javob: " + d.a[0];
+      r.appendChild(div);
+    });
+    // sendData works only when the Mini App was opened from a reply-keyboard button.
+    var canSend = !!(tg && tg.initData !== undefined && tg.sendData && tg.platform !== "unknown");
+    $("send").classList.toggle("hide", !canSend);
+    $("sendNote").classList.toggle("hide", !canSend);
+    show("result");
+  }
+
+  function sendResult() {
+    if (sent || !tg) return;
+    sent = true;
+    // Compact payload (sendData limit is 4096 bytes): question index + chosen answer index.
+    tg.sendData(JSON.stringify({ n: order.length, c: correct, a: answered, w: wrong }));
+  }
+
+  $("next").onclick = nextQ;
+  $("stop").onclick = finish;
+  $("send").onclick = sendResult;
+  $("restart").onclick = start;
+
+  fetch("questions.json", { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) { DATA = data; start(); })
+    .catch(function () { $("loading").textContent = "Savollarni yuklab bo'lmadi. Keyinroq urinib ko'ring."; });
+})();
+</script>
+</body>
+</html>

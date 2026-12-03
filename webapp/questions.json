@@ -1,0 +1,866 @@
+[
+ {
+  "q": "DMED tizimida avtorizatsiya qanday amalga oshiriladi?",
+  "a": [
+   "Login va parol yoki ERI kaliti orqali",
+   "Faqat SMS kod va pasport raqami orqali",
+   "Faqat yuz tasvirini skanerlash orqali",
+   "Faqat administrator bergan QR-kod bilan"
+  ]
+ },
+ {
+  "q": "DMED tizimini joriy etishning asosiy vazifalari qanday?",
+  "a": [
+   "Tibbiy xizmatlarni raqamlashtirish va yagona elektron tibbiy karta yuritish",
+   "Xodimlar ish haqini hisoblash va soliq hisobotlarini topshirishni yo'lga qo'yish",
+   "Dori-darmonlarning chakana savdosi va yetkazib berishni yo'lga qo'yish",
+   "Tibbiyot muassasalarini reklama qilish va mijozlar sonini oshirish"
+  ]
+ },
+ {
+  "q": "DMED qo'llab-quvvatlash xizmati bilan qanday usullar orqali bog'lanish mumkin?",
+  "a": [
+   "Call-markaz, Telegram bot va elektron pochta orqali",
+   "Faqat oddiy pochta xati va faks yuborish orqali",
+   "Faqat vazirlikka shaxsan borib ariza yozish orqali",
+   "Faqat viloyat hokimligi qabulxonasiga murojaat qilib"
+  ]
+ },
+ {
+  "q": "Bemor qaysi mobil ilova orqali shifokorga yozilishi mumkin?",
+  "a": [
+   "DMED mobil ilovasi",
+   "Instagram ilovasi",
+   "Click to'lov ilovasi",
+   "YouTube ilovasi"
+  ]
+ },
+ {
+  "q": "DMED tizimida bemorning yagona identifikatori (Med ID) qanday beriladi?",
+  "a": [
+   "Tizimda birinchi marta ro'yxatga olinganda avtomatik beriladi",
+   "Bemor uni har safar o'zi o'ylab topib tizimga kiritadi",
+   "Har bir tashrifda registrator yangisini qo'lda beradi",
+   "Faqat pullik xizmat uchun to'lov qilingandan so'ng beriladi"
+  ]
+ },
+ {
+  "q": "Bemor o'zini poliklinikaga mustaqil ravishda biriktirishi mumkinmi?",
+  "a": [
+   "Ha, mobil ilova yoki onlayn portal orqali",
+   "Yo'q, faqat yashash joyi bo'yicha avtomatik",
+   "Faqat bosh shifokorning yozma ruxsati bilan",
+   "Faqat Sog'liqni saqlash vazirligi orqali"
+  ]
+ },
+ {
+  "q": "DMED tizimida rasmiy hujjat aylanishi reestri sifatida qaysi internet-manba ishlatiladi?",
+  "a": [
+   "ijro.gov.uz",
+   "my.gov.uz",
+   "daryo.uz",
+   "uzum.uz"
+  ]
+ },
+ {
+  "q": "DMED tizimida qanday maxfiylik turi mavjud?",
+  "a": [
+   "Anonim (maxfiy) qabul — bemor shaxsi yashiriladi",
+   "Faqat shifokorlar uchun yopiq ichki chat rejimi",
+   "Bemor ma'lumotlari ommaviy ro'yxatda e'lon qilinadi",
+   "Faqat ijtimoiy tarmoqlardagi shaxsiy sahifa rejimi"
+  ]
+ },
+ {
+  "q": "Bemor birinchi marta DTMga murojaat qilganda qabulga yozish qanday amalga oshiriladi?",
+  "a": [
+   "Registraturada bemor JShShIR bo'yicha topiladi yoki qo'shiladi va bo'sh vaqtga yoziladi",
+   "Bemor navbatsiz to'g'ridan-to'g'ri statsionarga yotqiziladi va keyin ro'yxatga olinadi",
+   "Bemor faqat bosh shifokor bilan suhbatdan o'tgach keyingi oyga qabulga yoziladi",
+   "Birinchi murojaatda qabulga yozilmaydi, avval qog'oz shaklida ariza topshirish kerak"
+  ]
+ },
+ {
+  "q": "Bemorni qayta qabulga yozish uchun qanday ma'lumotlar zarur?",
+  "a": [
+   "Bemorning JShShIR yoki Med ID raqami, shifokor va vaqt",
+   "Bemorning ismi, ish joyi va qarindoshining telefon raqami",
+   "Faqat bemorning yashash manzili va pochta indeksi",
+   "Bemorning bank kartasi raqami va oldingi to'lov cheki"
+  ]
+ },
+ {
+  "q": "Birinchi tashrif paytida bemorning rasmini qanday to'g'ri olish kerak?",
+  "a": [
+   "Yuz to'g'ridan, yaxshi yorug'likda, bosh kiyimsiz, toza fonda",
+   "Yon tomondan, qorong'i xonada, chiroqni o'chirib turib",
+   "Quyoshdan saqlovchi ko'zoynak, niqob va bosh kiyim bilan",
+   "Boshqa bemorlar bilan birgalikda guruh rasmi tarzida"
+  ]
+ },
+ {
+  "q": "Hujjatlari yo'q bemorni qo'shishda qaysi maydonlarni to'ldirish kerak?",
+  "a": [
+   "F.I.Sh., tug'ilgan sana, jinsi va yashash manzili",
+   "Faqat pasport seriyasi, raqami va berilgan sanasi",
+   "Faqat ish joyi, lavozimi va ish telefon raqami",
+   "Bank kartasi raqami, egasining ismi va amal muddati"
+  ]
+ },
+ {
+  "q": "Tizimda xorijiy bemor (norezident)ni qidirish qanday ma'lumotlar bo'yicha amalga oshiriladi?",
+  "a": [
+   "Pasport raqami, F.I.Sh. va tug'ilgan sana bo'yicha",
+   "Faqat JShShIR (shaxsiy identifikatsiya raqami) bo'yicha",
+   "Faqat telefon raqami va elektron pochta bo'yicha",
+   "Avtomobil raqami va haydovchilik guvohnomasi bo'yicha"
+  ]
+ },
+ {
+  "q": "\"Qabullar-Aktiv\" bo'limida bemorlarning qanday statuslari mavjud?",
+  "a": [
+   "Kutilmoqda, Qabulda, Yakunlangan, Bekor qilingan",
+   "Onlayn, Oflayn, Band, Ta'tilda, Dam olish kunida",
+   "Buyurtma, To'langan, Yetkazilgan, Qaytarilgan",
+   "Yangi, Doimiy, VIP mijoz, Bloklangan foydalanuvchi"
+  ]
+ },
+ {
+  "q": "Reimbursatsiya va oddiy retsept o'rtasida qanday farq bor?",
+  "a": [
+   "Reimbursatsiyada dori davlat hisobidan beriladi, oddiyda bemor o'zi to'laydi",
+   "Oddiy retseptda dori davlat hisobidan beriladi, reimbursatsiyada bemor to'laydi",
+   "Ular o'rtasida farq yo'q, faqat retsept blankining rangi har xil bo'ladi",
+   "Reimbursatsiya retsepti faqat qog'ozda, oddiy retsept faqat elektron yoziladi"
+  ]
+ },
+ {
+  "q": "Reimbursatsiya retseptida \"Tabletkalar\" chiqarish shakli bo'lgan preparatni bemorga qancha miqdorda yozish mumkin?",
+  "a": [
+   "Belgilangan me'yor bo'yicha 1 oylik kursga yetadigan miqdorda",
+   "Cheklovsiz, bemor qancha so'rasa shuncha miqdorda yoziladi",
+   "Faqat 1 kunlik, ya'ni bir necha dona tabletka miqdorida",
+   "Bir yo'la 1 yillik davolash kursiga yetadigan miqdorda"
+  ]
+ },
+ {
+  "q": "Shifokor yoki amaliyotchi hamshira bemorni ko'rigini boshlash uchun qanday harakatlarni qilishi kerak?",
+  "a": [
+   "\"Qabullar-Aktiv\"dan bemorni tanlab \"Ko'rikni boshlash\"ni bosish",
+   "Bemor profilini o'chirib, uni tizimga qaytadan qo'shib chiqish",
+   "Tizimdan chiqib, boshqa brauzerda qayta avtorizatsiyadan o'tish",
+   "\"Jurnallar\" bo'limidan kunlik hisobotni chop etib, imzolash"
+  ]
+ },
+ {
+  "q": "Shifokor boshqa mutaxassisga yozilgan bemorni qabul qila oladimi?",
+  "a": [
+   "Yo'q, bemorni u yozilgan mutaxassis qabul qiladi",
+   "Ha, istalgan shifokor ruxsatsiz qabul qila oladi",
+   "Faqat bemorning qarindoshi yozma ruxsat bersa",
+   "Faqat dam olish va bayram kunlari qabul qila oladi"
+  ]
+ },
+ {
+  "q": "Bemorni vaqtga emas, balki jonli navbatga yozish mumkinmi? (masalan, barcha vaqtlar band bo'lsa)",
+  "a": [
+   "Ha, vaqtsiz jonli navbatga yozish mumkin",
+   "Yo'q, faqat keyingi bo'sh kunga yozish mumkin",
+   "Faqat bosh shifokor ruxsati bilan yozish mumkin",
+   "Yo'q, bemor ertasi kuni qayta kelishi kerak"
+  ]
+ },
+ {
+  "q": "Shifokor ko'rik paytida bemorni boshqa mutaxassisga yo'naltira oladimi?",
+  "a": [
+   "Ha, ko'rik davomida tizimda yo'llanma yaratadi",
+   "Yo'q, faqat qog'ozdagi yo'llanma orqali mumkin",
+   "Faqat ko'rik tugaganidan bir hafta keyin mumkin",
+   "Faqat bemor so'rasa va xizmat haqini to'lasa"
+  ]
+ },
+ {
+  "q": "Qanday davolash turi bilan yo'naltirish uchun direktor tasdig'i kerak emas?",
+  "a": [
+   "Shoshilinch gospitalizatsiya",
+   "Rejali yuqori texnologik davolash",
+   "Chet elga davolanishga yo'naltirish",
+   "Davlat hisobidan qimmat operatsiya"
+  ]
+ },
+ {
+  "q": "Gospitalizatsiya yo'naltirishisiz bemorni statsionarga rasmiylashtirish mumkinmi?",
+  "a": [
+   "Ha, shoshilinch holatda qabul bo'limida rasmiylashtiriladi",
+   "Yo'q, hech qanday holatda yo'llanmasiz yotqizilmaydi",
+   "Faqat bemor statsionar xizmati uchun oldindan to'lasa",
+   "Faqat Sog'liqni saqlash vazirligining ruxsati bilan"
+  ]
+ },
+ {
+  "q": "Bemor profilida qanday ma'lumotlarni ko'rish mumkin?",
+  "a": [
+   "Shaxsiy ma'lumotlar, tashxislar, ko'riklar, tahlillar va retseptlar",
+   "Faqat bemorning ismi, familiyasi, telefon raqami va rasmi",
+   "Bemorning bank hisoblari, kreditlari va soliq qarzdorligi",
+   "Bemorning ijtimoiy tarmoqdagi sahifalari va do'stlari ro'yxati"
+  ]
+ },
+ {
+  "q": "O'tkazilgan skrining ma'lumotlarini tahrirlash mumkinmi?",
+  "a": [
+   "Yo'q, saqlangan skriningni tahrirlab bo'lmaydi",
+   "Ha, istalgan xodim istalgan vaqtda o'zgartira oladi",
+   "Ha, bemor o'zi mobil ilova orqali o'zgartiradi",
+   "Faqat bir yil o'tgandan keyin tahrirlash mumkin"
+  ]
+ },
+ {
+  "q": "Bemorning antropometrik ma'lumotlari qayerga kiritiladi?",
+  "a": [
+   "Ko'rikdagi \"Antropometriya\" (vital ko'rsatkichlar) bo'limiga",
+   "\"Ombor\" bo'limidagi tovar qoldiqlari va kirim jadvaliga",
+   "\"Xodimlar\" bo'limidagi shifokorning shaxsiy kartasiga",
+   "\"Jurnallar\" bo'limidagi oylik va yillik statistik hisobotga"
+  ]
+ },
+ {
+  "q": "Shifokor bemorning ko'rik tarixini ko'ra oladimi?",
+  "a": [
+   "Ha, bemor profilidagi elektron tibbiy karta orqali",
+   "Yo'q, ko'rik tarixi faqat bemorning o'ziga ko'rinadi",
+   "Faqat qog'oz arxivdan yozma so'rov yuborib ko'radi",
+   "Faqat sud yoki prokuratura qarori asosida ko'radi"
+  ]
+ },
+ {
+  "q": "Xodimlardan kimlar reimbursatsiya retseptlarini yoza oladi?",
+  "a": [
+   "Oilaviy shifokorlar va tegishli huquq berilgan shifokorlar",
+   "Registratura xodimlari va qabulxonadagi navbatchi operatorlar",
+   "Bemorning o'zi mobil ilova orqali istalgan dorini yozadi",
+   "Ombor mudiri va dorixona sotuvchilari mustaqil ravishda"
+  ]
+ },
+ {
+  "q": "Bemorni patronaj rejasiga qo'shish uchun qanday harakatlarni qilish kerak?",
+  "a": [
+   "Bemor kartasida \"Patronaj\"ga o'tib, turi va sanasini belgilash",
+   "Bemorni tizimdan o'chirib, uni yangi bemor sifatida qo'shish",
+   "Bemorga SMS yuborib, uyiga borish vaqtini telefonda kelishish",
+   "\"Ombor\" bo'limidan dori chiqarib, hamshiraga topshirib qo'yish"
+  ]
+ },
+ {
+  "q": "Bemorga bir vaqtning o'zida bir nechta analizni tayinlash mumkinmi?",
+  "a": [
+   "Ha, bir vaqtda bir nechta analiz tayinlash mumkin",
+   "Yo'q, kuniga faqat bitta analiz tayinlash mumkin",
+   "Faqat bosh shifokorning yozma ruxsati bilan mumkin",
+   "Faqat bemor statsionarda yotgan bo'lsa mumkin"
+  ]
+ },
+ {
+  "q": "Fizioterapevtik kursni qo'shish uchun nima qilish kerak?",
+  "a": [
+   "\"Tayinlovlar\"da fizioterapiyani tanlab, seanslar soni va sanasini kiritish",
+   "Bemorni boshqa shahardagi sanatoriyga yo'llanma bilan yuborish kerak",
+   "\"Ombor\" bo'limida fizioterapiya apparatini tovar sifatida qo'shish",
+   "\"Jurnallar\" bo'limidan fizioterapiya hisobotini chop etib imzolash"
+  ]
+ },
+ {
+  "q": "Bemorning tibbiy kartasidagi \"Joriy ko'rik\" bo'limida \"Homiladorlik (Hisobga olish)\" murojaat epizodi avtomatik yaratilishi uchun nima qilish kerak?",
+  "a": [
+   "Ko'rikda homiladorlikni hisobga olishga oid tashxis qo'yish",
+   "Bemorni statsionarga yotqizib, kasallik tarixini ochish",
+   "Bemorning profil rasmini yangilab, manzilini o'zgartirish",
+   "Bemorga reimbursatsiya retsepti yozib, uni tasdiqlab qo'yish"
+  ]
+ },
+ {
+  "q": "Biksni qayta sterilizatsiyaga yuborish mumkinmi?",
+  "a": [
+   "Ha, biksni qayta sterilizatsiyaga yuborish mumkin",
+   "Yo'q, biks bir marta ishlatilib, utilizatsiya qilinadi",
+   "Faqat yangi biks sotib olingandan so'ng mumkin bo'ladi",
+   "Yo'q, bikslar umuman sterilizatsiya qilinmaydi"
+  ]
+ },
+ {
+  "q": "Bemorga qanday sog'liq guruhlarini ko'rsatish mumkin?",
+  "a": [
+   "Sog'lom, xavf guruhidagi va surunkali kasallar",
+   "Qon guruhlari bo'yicha: I, II, III va IV guruhlar",
+   "Yosh bo'yicha: bolalar, o'smirlar va kattalar",
+   "To'lov bo'yicha: oddiy, imtiyozli va VIP bemorlar"
+  ]
+ },
+ {
+  "q": "Tizimga yangi foydalanuvchi qanday qo'shiladi?",
+  "a": [
+   "Administrator \"Xodimlar\" bo'limida qo'shib, login va rol beradi",
+   "Foydalanuvchi o'zi saytda ro'yxatdan o'tib, istalgan rolni oladi",
+   "Bemor mobil ilova orqali yangi xodimni tizimga taklif qiladi",
+   "Yangi foydalanuvchini faqat vazirlik xodimi qo'sha oladi"
+  ]
+ },
+ {
+  "q": "Bitta xodimga bir nechta rolni biriktirish mumkinmi?",
+  "a": [
+   "Ha, bitta xodimga bir nechta rol biriktirish mumkin",
+   "Yo'q, har bir xodimga faqat bitta rol beriladi",
+   "Faqat bosh shifokorga ikkita rol berish mumkin",
+   "Faqat sinov muddatidagi yangi xodimlarga mumkin"
+  ]
+ },
+ {
+  "q": "Jurnallarni qaysi bo'limda ko'rish mumkin?",
+  "a": [
+   "\"Jurnallar\" (Hisobotlar) bo'limida",
+   "\"Ombor\" (Tovar qoldiqlari) bo'limida",
+   "\"Sozlamalar\" (Profil) bo'limida",
+   "\"Qabullar-Aktiv\" (Navbat) bo'limida"
+  ]
+ },
+ {
+  "q": "Tizimda avtomatik shakllantirilgan jurnallardagi ma'lumotlar qancha tez-tez yangilanadi?",
+  "a": [
+   "Real vaqtda, ma'lumot kiritilishi bilan",
+   "Yiliga bir marta, moliya yili yakunida",
+   "Oyiga bir marta, administrator qo'lda",
+   "Haftada bir marta, dushanba kunlari"
+  ]
+ },
+ {
+  "q": "Natijasi kiritilgan analizni bekor qilish mumkinmi?",
+  "a": [
+   "Yo'q, natija kiritilgan analiz bekor qilinmaydi",
+   "Ha, bemor mobil ilova orqali bekor qila oladi",
+   "Ha, registrator istalgan vaqtda bekor qila oladi",
+   "Ha, lekin faqat dam olish kunlari bekor qilinadi"
+  ]
+ },
+ {
+  "q": "Hamshiraga qanday bo'limlar ochiq?",
+  "a": [
+   "Qabullar, muolajalar, patronaj va ombor bo'limlari",
+   "Tizimning barcha administrator sozlamalari va rollar",
+   "Faqat xodimlarni qo'shish va o'chirish bo'limlari",
+   "Faqat moliya, ish haqi va buxgalteriya bo'limlari"
+  ]
+ },
+ {
+  "q": "Davolash kursi paytida preparatga allergik reaksiya ko'rsatilgandan so'ng amalni bekor qilish mumkinmi?",
+  "a": [
+   "Ha, sababini ko'rsatgan holda bekor qilish mumkin",
+   "Yo'q, kurs har qanday holatda oxirigacha davom etadi",
+   "Faqat bemor qo'shimcha xizmat haqini to'lasa mumkin",
+   "Faqat kurs tugaganidan bir oy keyin bekor qilinadi"
+  ]
+ },
+ {
+  "q": "Agar shifokor murojaat epizodidan bemorni gospitalizatsiyaga yo'naltirsa, nimani qilmaganda u gospitalizatsiya yo'naltirishini yarata olmaydi?",
+  "a": [
+   "Bemorga asosiy tashxis qo'ymaganda",
+   "Bemorning rasmini chop etmaganda",
+   "Ombordan dori-darmon chiqarmaganda",
+   "Bemorga SMS xabar yubormaganda"
+  ]
+ },
+ {
+  "q": "Yo'naltirish yaratishda bir nechta gospitalizatsiya maqsadini tanlash mumkinmi?",
+  "a": [
+   "Yo'q, faqat bitta maqsad tanlanadi",
+   "Ha, cheklovsiz istalgancha tanlanadi",
+   "Ha, kamida beshta maqsad majburiy",
+   "Maqsad umuman tanlanmaydi, avtomatik"
+  ]
+ },
+ {
+  "q": "Poliklinikadan gospitalizatsiyaga yo'naltirilgan bemorlar tizimning qaysi bo'limiga tushadi?",
+  "a": [
+   "Statsionarning \"Qabul bo'limi\" ro'yxatiga",
+   "Poliklinikaning \"Ombor\" bo'limi ro'yxatiga",
+   "\"Xodimlar\" bo'limidagi yangi xodimlar ro'yxatiga",
+   "Arxivga tushadi va hech kimga ko'rinmaydi"
+  ]
+ },
+ {
+  "q": "Shifokor qaysi statsionar ko'rigini faqat bir marta o'tkazishi mumkin?",
+  "a": [
+   "Birlamchi (qabul) ko'rigini",
+   "Kundalik (har kungi) ko'rikni",
+   "Navbatchi shifokor ko'rigini",
+   "Mutaxassis konsultatsiyasini"
+  ]
+ },
+ {
+  "q": "Bemorni statsionarga rasmiylashtirganda nima avtomatik ochiladi?",
+  "a": [
+   "Kasallik tarixi (statsionar tibbiy karta)",
+   "Yangi xodim profili va uning ish grafigi",
+   "Ombor hisoboti va dori qoldiqlari jadvali",
+   "Bemorning to'lov hisobi va elektron cheklari"
+  ]
+ },
+ {
+  "q": "Kasallik tarixida 096 formasini ochish uchun qanday amalni bajarish kerak?",
+  "a": [
+   "\"Formalar\" bo'limidan 096 shaklini tanlab qo'shish",
+   "Bemorni tizimdan o'chirib, qaytadan ro'yxatga olish",
+   "Tizimdagi parolni o'zgartirib, qaytadan avtorizatsiya",
+   "\"Jurnallar\" bo'limidan kunlik hisobotni chop etish"
+  ]
+ },
+ {
+  "q": "Bemorni statsionarning boshqa bo'limiga ko'chirish mumkinmi?",
+  "a": [
+   "Ha, \"Boshqa bo'limga o'tkazish\" funksiyasi orqali",
+   "Yo'q, avval chiqarib, keyin qayta yotqizish kerak",
+   "Faqat boshqa shifoxonaga ko'chirish mumkin, xolos",
+   "Faqat bosh shifokorning qog'ozdagi buyrug'i bilan"
+  ]
+ },
+ {
+  "q": "Gospitalizatsiyani tugatish uchun qaysi hujjat mutlaqo to'ldirilishi kerak?",
+  "a": [
+   "Chiqish epikrizi",
+   "Bemorning rasmi",
+   "Ombor hisoboti",
+   "Xodim ish grafigi"
+  ]
+ },
+ {
+  "q": "Hamshira qaysi omborning tovar qoldiqlarini ko'rib chiqishga ruxsati bor?",
+  "a": [
+   "O'zi biriktirilgan bo'lim (post) omborining",
+   "Respublikadagi barcha shifoxonalar omborining",
+   "Faqat boshqa shifoxona markaziy omborining",
+   "Hech qaysi omborning, ruxsat berilmagan"
+  ]
+ },
+ {
+  "q": "Laborant tahlil natijalarini tizimga kiritgandan so'ng nima qilish kerak?",
+  "a": [
+   "Natijani tasdiqlash, shunda u shifokorga ko'rinadi",
+   "Natijani o'chirib, tahlilni qaytadan buyurtma qilish",
+   "Bemorni tizimda qaytadan yangi bemor sifatida qo'shish",
+   "Hech narsa qilmaslik, natija bir kundan so'ng o'chadi"
+  ]
+ },
+ {
+  "q": "Quyidagi qurilmalarning qaysi biri yordamida Internetga ulanish mumkin?",
+  "a": [
+   "Modem",
+   "Monitor",
+   "Klaviatura",
+   "Printer"
+  ]
+ },
+ {
+  "q": "Kursorni harakatlantirish uchun qaysi qurilma ishlatiladi?",
+  "a": [
+   "Sichqoncha",
+   "Skanner",
+   "Klaviatura",
+   "Mikrofon"
+  ]
+ },
+ {
+  "q": "Skanner nima?",
+  "a": [
+   "Qog'ozdagi matn va rasmni raqamli shaklga o'tkazuvchi qurilma",
+   "Raqamli hujjatlarni qog'ozga chop etib beruvchi qurilma",
+   "Kompyuterdan ovoz va musiqa chiqarib beruvchi qurilma",
+   "Kompyuterni Internet tarmog'iga ulab beruvchi qurilma"
+  ]
+ },
+ {
+  "q": "Printer qaysi turga kiradi?",
+  "a": [
+   "Chiqarish qurilmasi",
+   "Kiritish qurilmasi",
+   "Xotira qurilmasi",
+   "Hisoblash qurilmasi"
+  ]
+ },
+ {
+  "q": "Modem vazifasi nima?",
+  "a": [
+   "Kompyuterni Internetga ulash uchun signalni o'zgartiradi",
+   "Hujjat va rasmlarni qog'ozga chop etish uchun ishlatiladi",
+   "Ovozni yozib olib, uni kompyuterda saqlash uchun kerak",
+   "Qog'ozdagi rasmlarni skanerlab, faylga aylantirib beradi"
+  ]
+ },
+ {
+  "q": "Operatsion tizimning asosiy vazifalaridan biri nima?",
+  "a": [
+   "Kompyuter resurslarini boshqarish va dasturlarni ishga tushirish",
+   "Faqat matnli hujjatlarni yozish, tahrirlash va chiroyli bezash",
+   "Faqat rasm chizish, fotosuratlarni tahrirlash va saqlash",
+   "Faqat Internet tezligini oshirish va viruslarni yo'qotish"
+  ]
+ },
+ {
+  "q": "Operatsion tizimlar turlariga misol keltiring.",
+  "a": [
+   "Windows, Linux, macOS",
+   "Word, Excel, PowerPoint",
+   "Google, Yandex, Bing",
+   "Telegram, WhatsApp, Viber"
+  ]
+ },
+ {
+  "q": "Microsoft Word dasturi nima uchun ishlatiladi?",
+  "a": [
+   "Matnli hujjatlarni yaratish va tahrirlash uchun",
+   "Elektron jadvallarda hisob-kitob qilish uchun",
+   "Slaydli taqdimotlar yaratish va ko'rsatish uchun",
+   "Video va audio fayllarni montaj qilish uchun"
+  ]
+ },
+ {
+  "q": "Wordda fayl kengaytmasi qanday?",
+  "a": [
+   ".docx",
+   ".xlsx",
+   ".pptx",
+   ".mp3"
+  ]
+ },
+ {
+  "q": "Word dasturida yangi hujjat qanday yaratiladi?",
+  "a": [
+   "File → New yoki Ctrl + N",
+   "File → Print yoki Ctrl + P",
+   "Edit → Undo yoki Ctrl + Z",
+   "Home → Bold yoki Ctrl + B"
+  ]
+ },
+ {
+  "q": "Ctrl + B tugmalari nima vazifa bajaradi?",
+  "a": [
+   "Matnni qalin (Bold) qiladi",
+   "Matnni kursiv (Italic) qiladi",
+   "Matn tagiga chiziq chizadi",
+   "Hujjatni saqlab qo'yadi"
+  ]
+ },
+ {
+  "q": "Wordda shrift (font) o'lchami qayerdan sozlanadi?",
+  "a": [
+   "Home menyusidagi shrift o'lchami maydonidan",
+   "Insert menyusidagi Table (Jadval) bo'limidan",
+   "View menyusidagi Zoom (Masshtab) tugmasidan",
+   "File menyusidagi Print (Chop etish) bo'limidan"
+  ]
+ },
+ {
+  "q": "Sahifa raqamini qanday qo'shish mumkin?",
+  "a": [
+   "Insert → Page Number",
+   "Review → Track Changes",
+   "View → Gridlines",
+   "Layout → Margins"
+  ]
+ },
+ {
+  "q": "Ctrl + S tugmalari nima uchun ishlatiladi?",
+  "a": [
+   "Hujjatni saqlash uchun",
+   "Matnni nusxalash uchun",
+   "Hujjatni chop etish uchun",
+   "Amalni bekor qilish uchun"
+  ]
+ },
+ {
+  "q": "Wordda hujjatga rasm qanday qo'shiladi?",
+  "a": [
+   "Insert → Pictures",
+   "Review → Spelling",
+   "Layout → Margins",
+   "View → Ruler"
+  ]
+ },
+ {
+  "q": "Ctrl + C va Ctrl + V nima vazifani bajaradi?",
+  "a": [
+   "Ctrl+C — nusxalash, Ctrl+V — qo'yish",
+   "Ctrl+C — kesish, Ctrl+V — o'chirish",
+   "Ctrl+C — chop etish, Ctrl+V — yopish",
+   "Ctrl+C — saqlash, Ctrl+V — ochish"
+  ]
+ },
+ {
+  "q": "Word hujjati qanday chop etiladi?",
+  "a": [
+   "File → Print yoki Ctrl + P",
+   "File → Save yoki Ctrl + S",
+   "Home → Bold yoki Ctrl + B",
+   "Insert → Table yoki Ctrl + T"
+  ]
+ },
+ {
+  "q": "Wordda jadval (table) qanday qo'shiladi?",
+  "a": [
+   "Insert → Table",
+   "Home → Font",
+   "Design → Themes",
+   "View → Zoom"
+  ]
+ },
+ {
+  "q": "Hujjatni qanday saqlash mumkin?",
+  "a": [
+   "File → Save yoki Ctrl + S",
+   "File → Print yoki Ctrl + P",
+   "Home → Cut yoki Ctrl + X",
+   "Home → Bold yoki Ctrl + B"
+  ]
+ },
+ {
+  "q": "Qaysi menyuda 'Bold', 'Italic', 'Underline' opsiyalari mavjud?",
+  "a": [
+   "Home (Bosh sahifa)",
+   "Insert (Qo'shish)",
+   "View (Ko'rinish)",
+   "Layout (Maket)"
+  ]
+ },
+ {
+  "q": "Ctrl + Z qanday vazifa bajaradi?",
+  "a": [
+   "Oxirgi amalni bekor qiladi",
+   "Hujjatni saqlab qo'yadi",
+   "Matnni qalin qilib beradi",
+   "Tanlangan matnni nusxalaydi"
+  ]
+ },
+ {
+  "q": "Qanday qilib hujjatni parol bilan himoyalash mumkin?",
+  "a": [
+   "File → Info → Protect Document → Encrypt with Password",
+   "Home → Styles → Modify Style → Format → Font",
+   "Insert → Header & Footer → Page Number → Format",
+   "Layout → Page Setup → Margins → Custom Margins"
+  ]
+ },
+ {
+  "q": "Excel dasturi asosan nima uchun ishlatiladi?",
+  "a": [
+   "Elektron jadvallar bilan ishlash va hisob-kitob qilish uchun",
+   "Matnli xat va rasmiy hujjatlarni yozish va bezash uchun",
+   "Slaydli taqdimot tayyorlash va uni namoyish qilish uchun",
+   "Fotosurat va rasmlarni tahrirlash va filtr berish uchun"
+  ]
+ },
+ {
+  "q": "Excel fayllarining kengaytmasi nima?",
+  "a": [
+   ".xlsx",
+   ".docx",
+   ".pptx",
+   ".jpg"
+  ]
+ },
+ {
+  "q": "Excelda formulani kiritish qanday belgidan boshlanadi?",
+  "a": [
+   "= (teng belgisi)",
+   "# (panjara belgisi)",
+   "@ (kuchukcha belgisi)",
+   "& (ampersand belgisi)"
+  ]
+ },
+ {
+  "q": "Qanday funksiyalar asosiy matematik hisob-kitoblar uchun ishlatiladi?",
+  "a": [
+   "SUM, AVERAGE, MIN, MAX",
+   "BOLD, ITALIC, UNDERLINE",
+   "COPY, PASTE, CUT, MOVE",
+   "PRINT, SAVE, OPEN, CLOSE"
+  ]
+ },
+ {
+  "q": "Excelda ustunlar qanday belgilanadi?",
+  "a": [
+   "Lotin harflari bilan (A, B, C ...)",
+   "Arab raqamlari bilan (1, 2, 3 ...)",
+   "Rim raqamlari bilan (I, II, III ...)",
+   "Kirill harflari bilan (А, Б, В ...)"
+  ]
+ },
+ {
+  "q": "Excelda jadvalni qanday saqlash mumkin?",
+  "a": [
+   "File → Save yoki Ctrl + S",
+   "Edit → Undo yoki Ctrl + Z",
+   "Home → Delete yoki Del",
+   "Home → Bold yoki Ctrl + B"
+  ]
+ },
+ {
+  "q": "Excelda AutoSum tugmasi nima uchun kerak?",
+  "a": [
+   "Tanlangan kataklar yig'indisini avtomatik hisoblaydi",
+   "Tanlangan kataklarga avtomatik rang va chegara beradi",
+   "Jadvalni avtomatik saqlab, faylni yopib qo'yadi",
+   "Tanlangan qator va ustunlarni avtomatik o'chiradi"
+  ]
+ },
+ {
+  "q": "Excelda katakdagi ma'lumotni nusxalash uchun qaysi tugmalar ishlatiladi?",
+  "a": [
+   "Ctrl + C",
+   "Ctrl + Z",
+   "Ctrl + B",
+   "Ctrl + P"
+  ]
+ },
+ {
+  "q": "Excelda ma'lumotlarni filtrlash qayerda amalga oshiriladi?",
+  "a": [
+   "Data → Filter",
+   "Insert → Picture",
+   "View → Zoom",
+   "File → Print"
+  ]
+ },
+ {
+  "q": "Excelda ustun yoki qatorni yashirish qayerdan amalga oshiriladi?",
+  "a": [
+   "Ustun sarlavhasiga o'ng tugma bosib, Hide tanlanadi",
+   "Insert menyusidan Chart (Diagramma) tanlanib qo'shiladi",
+   "Data menyusidan Sort (Saralash) buyrug'i tanlanadi",
+   "File menyusidan New (Yangi) buyrug'i tanlanib ochiladi"
+  ]
+ },
+ {
+  "q": "PowerPoint dasturining asosiy vazifasi nima?",
+  "a": [
+   "Taqdimotlar yaratish va namoyish qilish",
+   "Elektron jadvallarda hisob-kitob qilish",
+   "Matnli hujjatlarni yozish va chop etish",
+   "Ma'lumotlar bazasini yaratish va boshqarish"
+  ]
+ },
+ {
+  "q": "PowerPoint fayllarining kengaytmasi nima?",
+  "a": [
+   ".pptx",
+   ".docx",
+   ".xlsx",
+   ".exe"
+  ]
+ },
+ {
+  "q": "Slaydga matn qanday qo'shiladi?",
+  "a": [
+   "Matn maydoniga bosib yozish yoki Insert → Text Box",
+   "File → Print orqali matnni slaydga chop etish",
+   "View → Zoom orqali slaydni kattalashtirib yozish",
+   "Slide Show → From Beginning tugmasini bosib yozish"
+  ]
+ },
+ {
+  "q": "Qanday tugma yordamida taqdimotni ishga tushirish mumkin?",
+  "a": [
+   "F5",
+   "F1",
+   "F12",
+   "Esc"
+  ]
+ },
+ {
+  "q": "Qaysi menyuda slayd dizayni tanlanadi?",
+  "a": [
+   "Design (Dizayn)",
+   "Insert (Qo'shish)",
+   "Review (Tekshirish)",
+   "View (Ko'rinish)"
+  ]
+ },
+ {
+  "q": "PowerPointda rasm slaydga qanday qo'shiladi?",
+  "a": [
+   "Insert → Pictures",
+   "Home → Layout",
+   "Slide Show → From Beginning",
+   "Review → Comments"
+  ]
+ },
+ {
+  "q": "Animatsiya nima uchun kerak?",
+  "a": [
+   "Slayd elementlariga harakat effekti berib, taqdimotni jonli qilish",
+   "Taqdimot faylini avtomatik ravishda saqlab, nusxasini yaratish",
+   "Keraksiz slaydlarni avtomatik aniqlab, ularni o'chirib tashlash",
+   "Barcha slaydlarni printerda rangli qilib chop etib berish uchun"
+  ]
+ },
+ {
+  "q": "Internet nima?",
+  "a": [
+   "Dunyo kompyuter tarmoqlarini birlashtiruvchi global tarmoq",
+   "Bitta kompyuterga o'rnatiladigan oddiy matn muharriri dasturi",
+   "Kompyuterni viruslardan himoya qiluvchi antivirus dasturi",
+   "Ma'lumotlarni saqlovchi kompyuterning ichki qattiq diski"
+  ]
+ },
+ {
+  "q": "Veb-brauzer vazifasi nima?",
+  "a": [
+   "Veb-sahifalarni ochish va ko'rish uchun dastur",
+   "Hujjatlarni printerda chop etish uchun dastur",
+   "Kompyuterni viruslardan tozalash uchun dastur",
+   "Elektron jadvallar tuzish uchun mo'ljallangan dastur"
+  ]
+ },
+ {
+  "q": "Google Drive qanday xizmat turi?",
+  "a": [
+   "Bulutli (cloud) fayl saqlash xizmati",
+   "Kompyuter uchun antivirus xizmati",
+   "Onlayn video tomosha qilish xizmati",
+   "Mobil aloqa va SMS yuborish xizmati"
+  ]
+ },
+ {
+  "q": "YouTube qanday platforma?",
+  "a": [
+   "Video joylash va tomosha qilish platformasi",
+   "Elektron xat yuborish va qabul qilish xizmati",
+   "Onlayn to'lov va bank o'tkazmalari tizimi",
+   "Matnli hujjatlarni birgalikda tahrirlash dasturi"
+  ]
+ },
+ {
+  "q": "Elektron pochta (email) nima uchun kerak?",
+  "a": [
+   "Internet orqali xat va fayllarni yuborish va qabul qilish uchun",
+   "Video va audio fayllarni montaj qilib, tahrirlash uchun kerak",
+   "Elektron jadvallarda murakkab hisob-kitoblarni bajarish uchun",
+   "Kompyuterda rasm chizish va fotosuratlarni bezash uchun kerak"
+  ]
+ },
+ {
+  "q": "URL nima?",
+  "a": [
+   "Internetdagi veb-sahifa (resurs) manzili",
+   "Kompyuterga zarar yetkazuvchi virus turi",
+   "Operatsion tizimning bir turi yoki versiyasi",
+   "Rasm va hujjatlar uchun fayl formati"
+  ]
+ },
+ {
+  "q": "Wi-Fi nima?",
+  "a": [
+   "Simsiz tarmoqqa ulanish texnologiyasi",
+   "Tarmoqqa ulash uchun simli kabel turi",
+   "Kompyuterni himoyalovchi antivirus dasturi",
+   "Mobil qurilmalar uchun operatsion tizim"
+  ]
+ }
+]
