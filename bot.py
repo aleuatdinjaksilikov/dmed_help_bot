@@ -22,6 +22,9 @@ from aiogram.types import (
 )
 from dotenv import load_dotenv
 
+from admin import create_router
+from db import DB
+
 ROOT = Path(__file__).resolve().parent
 load_dotenv(ROOT / ".env")
 
@@ -29,10 +32,24 @@ BOT_TOKEN = os.environ["BOT_TOKEN"]
 WEBAPP_URL = os.environ["WEBAPP_URL"].rstrip("/")  # e.g. https://user.github.io/dmed_help_bot/webapp
 QUESTIONS = json.loads((ROOT / "webapp" / "questions.json").read_text(encoding="utf-8"))
 TOTAL = len(QUESTIONS)
+ADMIN_IDS = {int(x) for x in os.environ.get("ADMIN_IDS", "").replace(" ", "").split(",") if x}
+db = DB(ROOT / "bot.db")
 COUNTS = [c for c in (10, 20, 30, 50) if c < TOTAL] + [TOTAL]
 MSG_LIMIT = 4000  # Telegram hard limit is 4096
 
 dp = Dispatcher()
+
+
+@dp.update.outer_middleware()
+async def track_users(handler, event, data):
+    """Remember everyone who writes to the bot (for statistics and broadcasts)."""
+    user = data.get("event_from_user")
+    if user and not user.is_bot:
+        try:
+            db.touch_user(user.id, user.username, user.full_name)
+        except Exception:
+            logging.exception("touch_user failed")
+    return await handler(event, data)
 
 
 def count_keyboard() -> InlineKeyboardMarkup:
@@ -109,6 +126,7 @@ async def on_result(message: Message) -> None:
         await message.answer("Natijani o'qib bo'lmadi. Testni qaytadan boshlang: /start")
         return
 
+    db.add_result(message.from_user.id, n, correct, answered)
     pct = round(correct / n * 100)
     await message.answer(
         f"🏁 <b>Natija: {correct} / {n}</b> ({pct}%)\n"
@@ -136,6 +154,11 @@ async def on_result(message: Message) -> None:
 async def main() -> None:
     logging.basicConfig(level=logging.INFO)
     bot = Bot(BOT_TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
+    if ADMIN_IDS:
+        dp.include_router(create_router(db, ADMIN_IDS))
+        logging.info("Admin panel enabled for %s", sorted(ADMIN_IDS))
+    else:
+        logging.warning("ADMIN_IDS is empty - /admin is disabled")
     await dp.start_polling(bot)
 
 
